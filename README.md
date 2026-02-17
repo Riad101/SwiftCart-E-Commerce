@@ -1,3 +1,9 @@
+## 🔗 Live Site
+[Visit SwiftCart](https://reliable-taiyaki-85622c.netlify.app/)
+
+## 📦 Repository
+[View Source Code](https://github.com/Riad101/SwiftCart-E-Commerce)
+
 1) What is the difference between null and undefined?
 => The main difference between null and undefined is that null is no value set by developer on purpose but undefined is generally when developer forgets to assign any value.
 2) What is the use of the map() function in JavaScript? How is it different from forEach()?
